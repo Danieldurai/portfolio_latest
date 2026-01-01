@@ -156,20 +156,20 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   const contactForm = document.getElementById("contactForm");
-  contactForm.addEventListener("submit", function (e) {
-    e.preventDefault();
+  // contactForm.addEventListener("submit", function (e) {
+  //   e.preventDefault();
 
-    const name = document.getElementById("name").value;
-    const email = document.getElementById("email").value;
-    const subject = document.getElementById("subject").value;
-    const message = document.getElementById("message").value;
+  //   const name = document.getElementById("name").value;
+  //   const email = document.getElementById("email").value;
+  //   const subject = document.getElementById("subject").value;
+  //   const message = document.getElementById("message").value;
 
-    console.log("Form submitted:", { name, email, subject, message });
+  //   console.log("Form submitted:", { name, email, subject, message });
 
-    alert("Thank you for your message! I will get back to you soon.");
+  //   alert("Thank you for your message! I will get back to you soon.");
 
-    contactForm.reset();
-  });
+  //   contactForm.reset();
+  // });
 
   document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     anchor.addEventListener("click", function (e) {
@@ -216,3 +216,58 @@ document.addEventListener("DOMContentLoaded", function () {
     category.style.transitionDelay = `${index * 0.1}s`;
   });
 });
+
+
+//Email
+(function() {
+  // Replace with your actual EmailJS Public Key
+  emailjs.init("rX8Em2Kf1j-2oRghW");
+})();
+
+document.getElementById('contactForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+
+  const btn = event.target.querySelector('button');
+  btn.textContent = 'Sending...';
+  btn.disabled = true;
+
+  // These IDs come from your EmailJS dashboard
+  const serviceID = 'service_cuzgyxq';
+  const templateID = 'template_m61uesu';
+
+  emailjs.sendForm(serviceID, templateID, this)
+      .then(() => {
+          btn.textContent = 'Send Message';
+          btn.disabled = false;
+          
+          // Show Success Toast
+          showToast("Message sent successfully! 🚀", "#4fbe87");
+          
+          // Reset the form
+          document.getElementById('contactForm').reset();
+      }, (err) => {
+          btn.textContent = 'Send Message';
+          btn.disabled = false;
+          
+          // Show Error Toast
+          showToast("Failed to send message. Please try again.", "#f3616d");
+          console.error(JSON.stringify(err));
+      });
+});
+
+// Toast Function
+function showToast(message, color) {
+  Toastify({
+      text: message,
+      duration: 3000,
+      gravity: "top", // `top` or `bottom`
+      position: "right", // `left`, `center` or `right`
+      style: {
+          background: color,
+          borderRadius: "8px",
+      }
+  }).showToast();
+}
+
+// Automatically update the footer year
+document.getElementById('currentYear').textContent = new Date().getFullYear();

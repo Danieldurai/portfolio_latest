@@ -546,6 +546,7 @@ body {
     overflow: hidden;
     box-shadow: var(--shadow);
     transition: all 0.3s ease;
+    position: relative;
 }
 
 .project-card:hover {
@@ -610,6 +611,8 @@ body {
 
 .project-content {
     padding: 24px;
+    padding-bottom: 36px;
+    
 }
 
 .project-content h3 {
@@ -629,6 +632,8 @@ body {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
+    position: absolute;
+    bottom: 10px;
 }
 
 .project-tags span {

@@ -9,6 +9,11 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+  
+
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
   </head>
   <body>
     <nav class="navbar" id="navbar">
@@ -46,18 +51,17 @@
           <a href="#contact" class="btn btn-secondary">Get In Touch</a>
         </div>
         <div class="social-links">
-          <a href="https://github.com" target="_blank" aria-label="GitHub"
+          <a href="https://github.com/Danieldurai" target="_blank" aria-label="GitHub"
             ><i class="fab fa-github"></i
           ></a>
-          <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"
+          <a href="https://linkedin.com/in/daniel-durai-dev" target="_blank" aria-label="LinkedIn"
             ><i class="fab fa-linkedin"></i
           ></a>
-          <a href="https://twitter.com" target="_blank" aria-label="Twitter"
+          <!-- <a href="https://twitter.com" target="_blank" aria-label="Twitter"
             ><i class="fab fa-twitter"></i
-          ></a>
-          <a href="https://codepen.io" target="_blank" aria-label="CodePen"
-            ><i class="fab fa-codepen"></i
-          ></a>
+          ></a> -->
+          <a href="https://leetcode.com/u/Danieldurai/" target="_blank" aria-label="LeetCode"
+            ><i class="fas fa-code"></i></a>
         </div>
       </div>
       <div class="scroll-indicator">
@@ -245,14 +249,40 @@
       <div class="container">
         <h2 class="section-title">Personal Projects</h2>
         <div class="projects-grid">
+         
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="/weather.png" alt="World Weather" />
+              <div class="project-overlay">
+                <a href="https://weather-app-beta-five-55.vercel.app/" target="_blank" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i
+                ></a>
+                <a href="https://github.com/Danieldurai/weather_app" target="_blank" class="project-link"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>World Weather</h3>
+              <p>
+                An interactive weather app with a 3D globe to select cities and view real-time weather details on a clean dashboard.
+              </p>
+              <div class="project-tags">
+                <span>React</span>
+                <span>three.js</span>
+                <span>Chart.js</span>
+              </div>
+            </div>
+          </div>
           <div class="project-card">
             <div class="project-image">
               <img src="/trivia_quiz.png" alt="Task Management App" />
               <div class="project-overlay">
-                <a href="#" class="project-link"
+                <a href="https://trivia-quiz-omega-seven.vercel.app/" target="_blank" class="project-link"
                   ><i class="fas fa-external-link-alt"></i
                 ></a>
-                <a href="#" class="project-link"
+                <a href="https://github.com/Danieldurai/TriviaQuiz" target="_blank" class="project-link"
                   ><i class="fab fa-github"></i
                 ></a>
               </div>
@@ -260,39 +290,11 @@
             <div class="project-content">
               <h3>Trivia Quiz</h3>
               <p>
-                Collaborative task management tool with real-time updates,
-                drag-and-drop interface, and team collaboration features.
+                An interactive quiz app with multiple categories and difficulty levels, enabling users to test their knowledge through a clean and engaging experience.
               </p>
               <div class="project-tags">
-                <span>Vue.js</span>
-                <span>Firebase</span>
+                <span>React</span>
                 <span>Tailwind</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-image">
-              <img src="/weather_dashboard.png" alt="Weather Dashboard" />
-              <div class="project-overlay">
-                <a href="#" class="project-link"
-                  ><i class="fas fa-external-link-alt"></i
-                ></a>
-                <a href="#" class="project-link"
-                  ><i class="fab fa-github"></i
-                ></a>
-              </div>
-            </div>
-            <div class="project-content">
-              <h3>Weather Dashboard</h3>
-              <p>
-                Interactive weather application with location-based forecasts,
-                detailed analytics, and beautiful data visualizations.
-              </p>
-              <div class="project-tags">
-                <span>JavaScript</span>
-                <span>API</span>
-                <span>Chart.js</span>
               </div>
             </div>
           </div>
@@ -300,10 +302,10 @@
             <div class="project-image">
               <img src="/modern_dashboard.png" alt="E-commerce Platform" />
               <div class="project-overlay">
-                <a href="#" class="project-link"
+                <a href="https://modern-dashboard-layout-six.vercel.app/" target="_blank" class="project-link"
                   ><i class="fas fa-external-link-alt"></i
                 ></a>
-                <a href="#" class="project-link"
+                <a href="https://github.com/Danieldurai/modern_dashboard_layout" target="_blank" class="project-link"
                   ><i class="fab fa-github"></i
                 ></a>
               </div>
@@ -311,13 +313,11 @@
             <div class="project-content">
               <h3>Modern Dashboard Layout</h3>
               <p>
-                A fully responsive online shopping platform with cart
-                functionality, payment integration, and admin dashboard.
+                A clean, modern dashboard layout focused on clarity and usability.
               </p>
               <div class="project-tags">
                 <span>React</span>
-                <span>Node.js</span>
-                <span>MongoDB</span>
+                <span>Chart.js</span>
               </div>
             </div>
           </div>
@@ -326,10 +326,10 @@
             <div class="project-image">
               <img src="/themed_login.png" alt="Portfolio Website" />
               <div class="project-overlay">
-                <a href="#" class="project-link"
+                <a href="https://modern-login-with-custom-theme.vercel.app/" target="_blank" class="project-link"
                   ><i class="fas fa-external-link-alt"></i
                 ></a>
-                <a href="#" class="project-link"
+                <a href="https://github.com/Danieldurai/modern_login_with_custom_theme" target="_blank" class="project-link"
                   ><i class="fab fa-github"></i
                 ></a>
               </div>
@@ -337,13 +337,10 @@
             <div class="project-content">
               <h3>Dual Themed Login</h3>
               <p>
-                Modern agency website with smooth animations, dynamic content
-                loading, and stunning visual effects.
+                A dual-themed login page with light and dark modes for a seamless user experience.
               </p>
               <div class="project-tags">
-                <span>HTML5</span>
-                <span>CSS3</span>
-                <span>GSAP</span>
+                <span>Vue</span>
               </div>
             </div>
           </div>
@@ -351,60 +348,31 @@
           <div class="project-card">
             <div class="project-image">
               <img
-                src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=600"
+                src="/sidebar.png"
                 alt="Social Media Dashboard"
               />
               <div class="project-overlay">
-                <a href="#" class="project-link"
+                <a href="https://modern-react-sidebar-enho5haqm-danieldurais-projects.vercel.app/" target="_blank" class="project-link"
                   ><i class="fas fa-external-link-alt"></i
                 ></a>
-                <a href="#" class="project-link"
+                <a href="https://github.com/Danieldurai/modern_react_sidebar" target="_blank" class="project-link"
                   ><i class="fab fa-github"></i
                 ></a>
               </div>
             </div>
             <div class="project-content">
-              <h3>Social Media Dashboard</h3>
+              <h3>Modern Sidebar Design</h3>
               <p>
-                Analytics dashboard for social media metrics with real-time data
-                visualization and performance tracking.
+                A modern sidebar design focused on clean navigation and usability.
               </p>
               <div class="project-tags">
                 <span>React</span>
-                <span>TypeScript</span>
-                <span>D3.js</span>
+               
               </div>
             </div>
           </div>
 
-          <div class="project-card">
-            <div class="project-image">
-              <img
-                src="https://images.pexels.com/photos/1144256/pexels-photo-1144256.jpeg?auto=compress&cs=tinysrgb&w=600"
-                alt="Fitness Tracker"
-              />
-              <div class="project-overlay">
-                <a href="#" class="project-link"
-                  ><i class="fas fa-external-link-alt"></i
-                ></a>
-                <a href="#" class="project-link"
-                  ><i class="fab fa-github"></i
-                ></a>
-              </div>
-            </div>
-            <div class="project-content">
-              <h3>Fitness Tracker</h3>
-              <p>
-                Personal fitness tracking app with workout logging, progress
-                charts, and customizable fitness goals.
-              </p>
-              <div class="project-tags">
-                <span>Next.js</span>
-                <span>PostgreSQL</span>
-                <span>Prisma</span>
-              </div>
-            </div>
-          </div>
+       
         </div>
       </div>
     </section>
@@ -424,21 +392,21 @@
                 <i class="fas fa-envelope"></i>
                 <div>
                   <h4>Email</h4>
-                  <a href="mailto:alex@example.com">alex@example.com</a>
+                  <a href="mailto:alex@example.com">danieldurai2809@gmail.com</a>
                 </div>
               </div>
               <div class="contact-item">
                 <i class="fas fa-phone"></i>
                 <div>
                   <h4>Phone</h4>
-                  <a href="tel:+1234567890">+1 (234) 567-890</a>
+                  <a href="tel:+1234567890">+91 6374340731</a>
                 </div>
               </div>
               <div class="contact-item">
                 <i class="fas fa-map-marker-alt"></i>
                 <div>
                   <h4>Location</h4>
-                  <p>San Francisco, CA</p>
+                  <p>Tambaram, Chennai</p>
                 </div>
               </div>
             </div>
@@ -489,7 +457,7 @@
     <footer class="footer">
       <div class="container">
         <div class="footer-content">
-          <p>&copy; 2024 Alex Johnson. All rights reserved.</p>
+          <p>&copy; <span id="currentYear">2024</span> Daniel Durai. All rights reserved.</p>
           <div class="footer-links">
             <a href="#home">Home</a>
             <a href="#about">About</a>
